@@ -1,0 +1,34 @@
+{
+  "limits": {
+    "capture_bytes": 360,
+    "open": 2,
+    "overhead_ms": 16
+  },
+  "policy": {
+    "version": 1,
+    "strata": {
+      "N/inquiry": 0.5,
+      "S/handoff": 0.5
+    },
+    "coverage_window": [
+      0,
+      30
+    ],
+    "min_complete": 2
+  },
+  "paths": {
+    "inquiry": [
+      "front",
+      "lookup"
+    ],
+    "handoff": [
+      "front",
+      "store",
+      "partner"
+    ]
+  },
+  "release": [
+    "g1",
+    "g2"
+  ]
+}

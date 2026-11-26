@@ -1,0 +1,19 @@
+{"at": 1, "kind": "request", "trace": "t1", "site": "N", "category": "inquiry", "generation": "g1", "preselected": 0.11}
+{"at": 2, "kind": "request", "trace": "t2", "site": "N", "category": "inquiry", "generation": "g2", "preselected": 0.18}
+{"at": 3, "kind": "sample", "trace": "t1", "leg": "front", "bytes": 48, "app_ms": 10}
+{"at": 4, "kind": "sample", "trace": "t1", "leg": "lookup", "bytes": 48, "app_ms": 75}
+{"at": 5, "kind": "instrument", "trace": "t1", "sampling_overhead_ms": 7}
+{"at": 6, "kind": "sample", "trace": "t2", "leg": "front", "bytes": 48, "app_ms": 9}
+{"at": 7, "kind": "capture_timeout", "trace": "t2"}
+{"at": 8, "kind": "policy", "version": 2, "strata": {"N/inquiry": 0.5, "S/handoff": 1.0}, "emphasis": "suspected_slow"}
+{"at": 9, "kind": "request", "trace": "t3", "site": "S", "category": "handoff", "generation": "g2", "preselected": 0.93}
+{"at": 10, "kind": "sample", "trace": "t2", "leg": "lookup", "bytes": 56, "app_ms": 95}
+{"at": 11, "kind": "instrument", "trace": "t2", "sampling_overhead_ms": 5}
+{"at": 11, "kind": "request", "trace": "t4", "site": "N", "category": "inquiry", "generation": "g1", "preselected": 0.15}
+{"at": 11, "kind": "request", "trace": "t5", "site": "N", "category": "inquiry", "generation": "g2", "preselected": 0.17}
+{"at": 12, "kind": "trace_complete", "trace": "t4", "legs": {"front": 4, "lookup": 36}, "bytes": 68, "sampling_overhead_ms": 2}
+{"at": 12, "kind": "trace_complete", "trace": "t5", "legs": {"front": 5, "lookup": 47}, "bytes": 68, "sampling_overhead_ms": 2}
+{"at": 12, "kind": "budget", "site": "S", "overhead_ms": 0}
+{"at": 13, "kind": "compare", "id": "comp1", "scope": ["N/inquiry", "S/handoff"]}
+{"at": 15, "kind": "observation_correction", "trace": "t2", "leg": "lookup", "status": "unverified"}
+{"at": 16, "kind": "restart", "endpoint": "diagnostic"}

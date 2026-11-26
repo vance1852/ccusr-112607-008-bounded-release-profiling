@@ -1,0 +1,9 @@
+{"at": 1, "kind": "request", "trace": "a1", "site": "N", "category": "inquiry", "generation": "g1", "preselected": 0.05}
+{"at": 1, "kind": "request", "trace": "b1", "site": "N", "category": "inquiry", "generation": "g2", "preselected": 0.08}
+{"at": 2, "kind": "trace_complete", "trace": "a1", "legs": {"front": 4, "lookup": 35}, "bytes": 68, "sampling_overhead_ms": 3}
+{"at": 2, "kind": "trace_complete", "trace": "b1", "legs": {"front": 5, "lookup": 33}, "bytes": 68, "sampling_overhead_ms": 3}
+{"at": 3, "kind": "request", "trace": "a2", "site": "N", "category": "inquiry", "generation": "g1", "preselected": 0.17}
+{"at": 3, "kind": "request", "trace": "b2", "site": "N", "category": "inquiry", "generation": "g2", "preselected": 0.13}
+{"at": 4, "kind": "trace_complete", "trace": "a2", "legs": {"front": 4, "lookup": 39}, "bytes": 70, "sampling_overhead_ms": 4}
+{"at": 4, "kind": "trace_complete", "trace": "b2", "legs": {"front": 6, "lookup": 64}, "bytes": 70, "sampling_overhead_ms": 5}
+{"at": 5, "kind": "compare", "id": "comp-ok", "scope": ["N/inquiry"]}
